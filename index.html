@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jugnu Kumari | Portfolio</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="container nav">
+    <h2>Jugnu Kumari</h2>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    <ul id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-box">
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Jugnu Kumari</span></h1>
+      <p>
+        I design and build clean, responsive web applications with focus on user experience.
+      </p>
+      <a href="contact.html" class="btn">Contact Me</a>
+    </div>
+
+    <div class="hero-img">
+      <img src="images/profile.jpeg" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section">
+  <div class="container">
+    <h2 class="title">Skills</h2>
+
+    <div class="grid-3">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">Node.js</div>
+      <div class="card">MongoDB</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section">
+  <div class="container">
+    <h2 class="title">Projects</h2>
+
+    <div class="grid-2">
+
+      <div class="project">
+        <img src="images/project2.jpeg">
+        <div class="project-body">
+          <h3>Portfolio Website</h3>
+          <p>Modern responsive portfolio built using HTML & CSS.</p>
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="images/project1.jpeg">
+        <div class="project-body">
+          <h3>Task Manager</h3>
+          <p>JavaScript-based task manager with local storage.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Jugnu Kumari</p>
+</footer>
+
+<script>
+  const hamburger = document.getElementById("hamburger");
+  const navLinks = document.getElementById("nav-links");
+  hamburger.addEventListener("click", () => {
+    hamburger.classList.toggle("active");
+    navLinks.classList.toggle("open");
+  });
+</script>
+</body>
+</html>
